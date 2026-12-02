@@ -21,7 +21,7 @@ This was not built with a team or a budget: the only paid piece is the Claude su
 | **Nothing goes out without the client's OK.** | A validation step with *Validé* / *À corriger* on every item. Fully automatic publishing was deliberately not built. |
 | **The client's voice, not an AI voice.** | A brief as the source of truth, a list of banned words and clichés, and a weekly diff of the client's edits that turns every correction into a writing rule. |
 | **Coaching, not therapy.** | Content describes behaviours, never diagnoses, and articles touching on emotional pain carry a reminder of that limit. |
-| **No invented facts.** | No made-up prices, testimonials, statistics or links. Missing information becomes a `[TO CONFIRM WITH CLIENT]` placeholder. |
+| **No invented facts.** | No made-up prices, testimonials, statistics or links. Missing information is flagged for the client to confirm, never filled in by the AI. |
 | **The agent can't download Canva exports itself.** | The manager drops the exports in chat once a week. The images are then hosted on the website, because exports expire within hours and Buffer needs permanent URLs. |
 | **Some formats can't be scheduled.** | Stories and the face-to-camera Reel are posted by hand. Buffer handles carousels and text Reels. |
 
@@ -134,7 +134,7 @@ Weekly rhythm, built for reach (Reels) and saves and shares (carousels):
 
 - **Human in the loop:** nothing is published unless the client has validated it. Fully automatic publishing without a human trigger was deliberately not built.
 - **Brand voice:** a brief is the source of truth, with banned clichés and words (the client can add more at any time). Every text and visual goes through a quality filter.
-- **No invented facts:** no made-up prices, testimonials, statistics or links. Missing information becomes a `[TO CONFIRM WITH CLIENT]` placeholder.
+- **No invented facts:** no made-up prices, testimonials, statistics or links. Missing information is flagged for the client to confirm, never filled in by the AI.
 - **Scope of practice:** coaching content never presents itself as therapy. Articles that touch on emotional pain carry a sober reminder of that limit.
 - **Free tiers only ($0 budget outside Claude):** Buffer's free plan allows 10 scheduled posts, so Instagram gets everything and Facebook only gets the carousels.
 - **Housekeeping:** a fully published week is archived as a recap, which the agent uses so it never repeats a topic, and its working folder is then trashed.
@@ -153,11 +153,11 @@ Weekly rhythm, built for reach (Reels) and saves and shares (carousels):
 
 ## Roadmap
 
-- [ ] Lead magnet with an email welcome sequence (free email tool)
-- [ ] Comment-a-keyword to DM automation
-- [ ] Tracked links in the Instagram bio and website analytics
-- [ ] Monthly competitor deep-dive (top posts of 10–15 accounts in the niche)
-- [ ] Network access so the agent fetches Canva exports itself, with no manual download
+- Lead magnet with an email welcome sequence (free email tool)
+- Comment-a-keyword to DM automation
+- Tracked links in the Instagram bio and website analytics
+- Monthly competitor deep-dive (top posts of 10–15 accounts in the niche)
+- Network access so the agent fetches Canva exports itself, with no manual download
 
 ---
 
